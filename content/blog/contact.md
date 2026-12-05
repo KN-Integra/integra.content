@@ -39,9 +39,10 @@ ul. Czarnowiejska 30/4<br />
 
 - **Prezes**: Karpiak Mateusz
 - **Wiceprezes**: Piotrowski Andrzej
+- **Skarbnik**: Joniec Karol
 - **Koordynator Koordynatorów**: Wojtas Jakub
 - **Rzecznik**: Mazur Szymon
-- **Skarbnik**: Joniec Karol
+
 
 ## Dane Kontaktowe
 
@@ -49,7 +50,7 @@ ul. Czarnowiejska 30/4<br />
 - **Sponsoring i Współprace**: [rzecznik.integra@gmail.com](mailto:rzecznik.integra@gmail.com)
 - **Kontakt z Zarządem**: [integra@agh.edu.pl](mailto:integra@agh.edu.pl)
 - **Tel**: [+48 782 813 331](tel:+48782813331)
-- **Tel**: [+48 538 456 148](tel:+48782813331)
+- **Tel**: [+48 538 456 148](tel:+48538456148)
 
 ## Opiekunowie koła:
 

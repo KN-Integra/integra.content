@@ -1,5 +1,5 @@
 ---
-lastmod: 2023-06-17T10:13:20Z
+lastmod: 2026-12-5T10:15:20Z
 head:
   meta:
     - name: keywords
@@ -16,6 +16,6 @@ head:
 
 # Nasze projekty
 
-## [Aktualne projekty](./projects/current)
+## [Aktualne projekty](./current)
 
-## [Zakończone projekty](./projects/finished)
+## [Zakończone projekty](./finished)

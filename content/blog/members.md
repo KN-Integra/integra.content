@@ -14,19 +14,32 @@ head:
       content: 2023-03-21T21:23:00
 ---
 
+::hero-photo{src="/img/czlonkowie.jpg" alt="Wspólne zdjęcie członków KN Integra"}
 # Członkowie
+::
+
+:member-stats{items="members,honorary"}
 
 :table-of-contents
 
 ## Lista Członków Zarządu KN Integra :academic-year
-- **Prezes**: Karpiak Mateusz
-- **Wiceprezes**: Piotrowski Andrzej
-- **Koordynator Koordynatorów**: Wojtas Jakub
-- **Rzecznik**: Mazur Szymon
-- **Skarbnik**: Joniec Karol
+
+::board{id="zarzad"}
+:::board-member{name="Karpiak Mateusz" role="Prezes" photo="/img/zarzad/karpiak.jpg" featured}
+:::
+:::board-member{name="Piotrowski Andrzej" role="Wiceprezes" photo="/img/zarzad/piotrowski.jpg"}
+:::
+:::board-member{name="Wojtas Jakub" role="Koordynator Koordynatorów" photo="/img/zarzad/wojtas.jpg"}
+:::
+:::board-member{name="Mazur Szymon" role="Rzecznik" photo="/img/zarzad/mazur.jpg"}
+:::
+:::board-member{name="Joniec Karol" role="Skarbnik" photo="/img/zarzad/joniec.jpg"}
+:::
+::
 
 ## Lista Członków KN Integra :academic-year
 
+::member-list{id="czlonkowie"}
 - Adamek Miłosz
 - Andruch Piotr
 - Bałys Szymon
@@ -49,9 +62,11 @@ head:
 - Stec Samuel
 - Szot Jan
 - Wojtas Jakub
+::
 
 ## Członkowie Honorowi
 
+::member-list{id="honorowi"}
 - Jakub Sikora
 - Mateusz Szynal
 - Sebastian Soczawa
@@ -77,3 +92,4 @@ head:
 - Życzkowski Jan
 - Baczmański Maciej
 - Pudło Jakub
+::

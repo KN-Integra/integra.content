@@ -18,4 +18,17 @@ head:
 
 [![integra-logo.png](https://i.postimg.cc/T2NmZ0t5/integra-logo.png)](http://www.integra.agh.edu.pl/)
 
-## Koło Integra gromadzi ludzi z pasją, którzy poprzez realizację projektów rozwijają swoje zainteresowania. Integra - to jest to!
+Koło Integra gromadzi ludzi z pasją, którzy poprzez realizację projektów rozwijają swoje zainteresowania.
+
+## Integra – to jest to!
+
+:member-stats{items="members,current,finished" links}
+
+## Poznaj nas
+
+::member-list
+- [**O nas** – kim jesteśmy i czym się zajmujemy](/blog/about)
+- [**Projekty** – roboty, nad którymi pracujemy](/blog/projects)
+- [**Członkowie** – ludzie, którzy tworzą Integrę](/blog/members)
+- [**Kontakt** – napisz do nas](/blog/contact)
+::
