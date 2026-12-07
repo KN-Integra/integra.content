@@ -1,58 +1,99 @@
 ---
-lastmod: 2026-11-11T14:00:00Z
-head:
-  meta:
-    - name: keywords
-      content: contact, kontakt
-    - name: robots
-      content: index follow
-    - name: author
-      content: Iwo Strzeboński
-    - name: copyright
-      content: © 2024 KN Integra
-    - name: createdAt
-      content: 2024-02-20T08:37:55Z
+title: Kontakt
 ---
 
 # Kontakt
 
-## Siedziba Koła
+Wybierz, w jakiej sprawie piszesz. Trafisz od razu do osób, które się tym zajmują.
 
-<!-- TODO: Create a new component -->
+::contact-hub
+---
+channels:
+  - id: wspolpraca
+    icon: "🤝"
+    color: "#f5b301"
+    audience: "Firmy i organizacje"
+    title: "Współpraca i sponsoring (PR/FR)"
+    text: "Szukasz partnera do projektu, chcesz wesprzeć koło albo Robocomp, zaprosić nas z robotami na wydarzenie? Napisz do sekcji PR/FR, która zajmuje się współpracą z firmami."
+    topics: ["Sponsoring", "Wspólne projekty", "Pokazy i warsztaty", "Patronaty"]
+    email: "prfr@example.com"
+    people:
+      - name: "Jan Kowalski"
+        role: "Koordynator PR/FR"
+        photo: ""
+        email: "jan.kowalski@example.com"
+        phone: "+48 600 000 001"
+      - name: "Anna Nowak"
+        role: "PR/FR · sponsoring"
+        photo: ""
+        email: "anna.nowak@example.com"
+        phone: "+48 600 000 002"
+      - name: "Piotr Wiśniewski"
+        role: "PR/FR · wydarzenia"
+        photo: ""
+        email: "piotr.wisniewski@example.com"
+        phone: "+48 600 000 003"
 
-<div style="display: inline-flex; align-items: center">
+  - id: dolacz
+    icon: "🎓"
+    color: "#10b981"
+    audience: "Studenci"
+    title: "Dołącz do koła"
+    text: "Studiujesz na AGH i chcesz budować roboty? Odezwij się, opowiemy o projektach i o tym, jak zacząć."
+    topics: ["Rekrutacja", "Projekty", "Spotkania"]
+    email: "rekrutacja@example.com"
+    links:
+      - label: "Facebook"
+        href: "https://www.facebook.com/knintegra"
+    people:
+      - name: "Karpiak Mateusz"
+        role: "Prezes"
+        email: "prezes@example.com"
+        phone: "+48 600 000 004"
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d892.4864951431068!2d19.917472383199758!3d50.06662065744445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTDCsDAzJzU5LjkiTiAxOcKwNTUnMDQuMCJF!5e0!3m2!1spl!2spl!4v1708418116040!5m2!1spl!2spl" style="width: 25rem; aspect-ratio: 4/3; margin-right: 2rem" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  - id: robocomp
+    icon: "🏆"
+    color: "#38bdf8"
+    audience: "Zawodnicy i goście"
+    title: "Festiwal Robotyki Robocomp"
+    text: "Pytania o zapisy, regulaminy kategorii i sam festiwal najlepiej kierować przez stronę Robocompa."
+    links:
+      - label: "Strona Robocompa"
+        href: "https://www.robocomp.info"
 
-<div style="padding-left: 2rem; border-left: 1px dotted #71717a">
-Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie<br />
-Wydział Inżynierii Mechanicznej i Robotyki<br />
-Pawilon B-4<br />
-Laboratorium Pojazdów Autonomicznych H117 (LPA)<br />
-ul. Czarnowiejska 30/4<br />
-30-059 Kraków
-</div>
+  - id: ogolne
+    icon: "✉️"
+    color: "#a78bfa"
+    audience: "Wszyscy"
+    title: "Inne sprawy"
+    text: "Media, uczelnia, pytania ogólne: napisz do zarządu koła."
+    email: "kontakt@example.com"
+    people:
+      - name: "Mazur Szymon"
+        role: "Rzecznik"
+        email: "rzecznik@example.com"
+        phone: "+48 600 000 005"
 
-</div>
+# Siedziba koła (puste pola się nie pokazują)
+place:
+  address: "AGH, budynek B1\nal. Mickiewicza 30, Kraków"
+  room: "Sala 123, Katedra Automatyki i Robotyki"
+  map: "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d892.4864951431068!2d19.917472383199758!3d50.06662065744445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTDCsDAzJzU5LjkiTiAxOcKwNTUnMDQuMCJF!5e0!3m2!1spl!2spl!4v1708418116040!5m2!1spl!2spl"
 
-## Władze Koła
+# Opiekun naukowy koła
+supervisor:
+  title: "dr hab. inż."
+  name: "Marek Długosz"
+  unit: "Katedra Automatyki i Robotyki, WEAIiIB AGH"
+  email: "opiekun@example.com"
+  photo: ""
+  page: "https://www.agh.edu.pl"
 
-- **Prezes**: Karpiak Mateusz
-- **Wiceprezes**: Piotrowski Andrzej
-- **Skarbnik**: Joniec Karol
-- **Koordynator Koordynatorów**: Wojtas Jakub
-- **Rzecznik**: Mazur Szymon
+socials:
+  - label: "Facebook"
+    href: "https://www.facebook.com/knintegra"
+  - label: "Robocomp"
+    href: "https://www.robocomp.info"
+---
+::
 
-
-## Dane Kontaktowe
-
-- **Kontakt Główny**: [kontakt.knintegra@gmail.com](mailto:kontakt.knintegra@gmail.com)
-- **Sponsoring i Współprace**: [rzecznik.integra@gmail.com](mailto:rzecznik.integra@gmail.com)
-- **Kontakt z Zarządem**: [integra@agh.edu.pl](mailto:integra@agh.edu.pl)
-- **Tel**: [+48 782 813 331](tel:+48782813331)
-- **Tel**: [+48 538 456 148](tel:+48538456148)
-
-## Opiekunowie koła:
-
-- dr hab. inż. Marek Długosz – [mdlugosz@agh.edu.pl](mailto:mdlugosz@agh.edu.pl)
-- prof. dr hab. inż. Paweł Skruch – [skruch@agh.edu.pl](mailto:skruch@agh.edu.pl)

@@ -1,9 +1,9 @@
 ---
-lastmod: 2026-12-5T10:15:20Z
+lastmod: 2026-12-06T23:45:00Z
 head:
   meta:
     - name: keywords
-      content: projects, robots
+      content: projects, current, in-progress, robots
     - name: robots
       content: index follow
     - name: author
@@ -11,11 +11,13 @@ head:
     - name: copyright
       content: © 2023 KN Integra
     - name: createdAt
-      content: 2023-03-20T19:40:00Z
+      content: 2023-03-21T21:25:00Z
 ---
 
-# Nasze projekty
+# Aktualne projekty
 
-## [Aktualne projekty](./current)
+Nad tymi robotami pracujemy teraz. Kliknij projekt, żeby poznać szczegóły, zespół i nagrody.
 
-## [Zakończone projekty](./finished)
+::project-list{folder="current"}
+::
+

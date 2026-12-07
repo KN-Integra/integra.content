@@ -1,0 +1,139 @@
+# JEDYNE miejsce z listą osób. Z tego pliku budują się: zarząd, lista członków,
+# członkowie honorowi, okienka z profilem i liczniki na stronie głównej.
+#
+# Pola (wszystko poza name jest opcjonalne):
+#   name:      imię i nazwisko
+#   type:      czlonek  albo  honorowy   (bez tego pola osoba nie jest na żadnej z tych dwóch list)
+#   board:     funkcja w zarządzie, np. "Prezes" -> osoba pokazuje się w zarządzie
+#   featured:  true -> duże zdjęcie na górze zarządu (prezes)
+#   photo:     ścieżka do zdjęcia w public/, np. /img/zarzad/nazwisko.jpg
+#   coordinator: nazwa projektu, który osoba koordynuje -> wyróżniony kafelek na liście członków
+#   role:      rola pokazywana w okienku
+#   bio:       1–3 zdania o sobie
+#   projects:  [Projekt 1, Projekt 2]
+#   github / linkedin / email / www:  linki
+#   page:      link do pełnej podstrony o osobie
+#
+# Kolejność w pliku = kolejność na stronie.
+# Nowy rok akademicki: zmień "board" przy osobach, a absolwentom zmień type na honorowy.
+
+people:
+  # --- zarząd (osoby z board) ---
+  - name: Karpiak Mateusz
+    coordinator: "Zebulon"
+    type: "czlonek"
+    board: "Prezes"
+    featured: true
+    photo: "/img/zarzad/karpiak.jpg"
+    projects: [Zebulon, Modułowa Przestrzeń Badawcza, Smashbot]
+  - name: Piotrowski Andrzej
+    board: "Wiceprezes"
+    photo: "/img/zarzad/piotrowski.jpg"
+  - name: Wojtas Jakub
+    type: "czlonek"
+    board: "Koordynator Koordynatorów"
+    photo: "/img/zarzad/wojtas.jpg"
+  - name: Mazur Szymon
+    type: "czlonek"
+    board: "Rzecznik"
+    photo: "/img/zarzad/mazur.jpg"
+  - name: Joniec Karol
+    type: "czlonek"
+    board: "Skarbnik"
+    photo: "/img/zarzad/joniec.jpg"
+
+  # --- członkowie ---
+  - name: Adamek Miłosz
+    type: "czlonek"
+  - name: Andruch Piotr
+    type: "czlonek"
+  - name: Bałys Szymon
+    type: "czlonek"
+  - name: Bartuzi Krzysztof
+    type: "czlonek"
+  - name: Ciecierska Amelia
+    type: "czlonek"
+  - name: Gałązka Piotr
+    type: "czlonek"
+  - name: Gładysz Szymon
+    type: "czlonek"
+  - name: Hrymak Wiktor
+    type: "czlonek"
+  - name: Jelonek Kacper
+    type: "czlonek"
+  - name: Kaczyński Emilian
+    type: "czlonek"
+  - name: Kisielewicz Jakub
+    coordinator: "Smashbot"
+    type: "czlonek"
+    projects: [Smashbot, Zebulon]
+  - name: Maciuga Adam
+    coordinator: "Wheel-E"
+    type: "czlonek"
+    projects: [Wheel-E]
+  - name: Malituin Oleksandr
+    type: "czlonek"
+  - name: Maszczyk Karol
+    type: "czlonek"
+  - name: Olszak Anna
+    type: "czlonek"
+  - name: Osowski Jakub
+    coordinator: "Micro Mouse"
+    type: "czlonek"
+    projects: [Micro Mouse]
+  - name: Stec Samuel
+    type: "czlonek"
+  - name: Szot Jan
+    type: "czlonek"
+
+  # --- członkowie honorowi ---
+  - name: Jakub Sikora
+    type: "honorowy"
+  - name: Mateusz Szynal
+    type: "honorowy"
+  - name: Sebastian Soczawa
+    type: "honorowy"
+  - name: Aleksandrowicz Maciej
+    type: "honorowy"
+  - name: Bieszczad Rafał
+    type: "honorowy"
+  - name: Borkowski Mariusz
+    type: "honorowy"
+  - name: Hadasz Artur
+    type: "honorowy"
+  - name: Janiczka Rafał
+    type: "honorowy"
+  - name: Kozłowski Bartosz
+    type: "honorowy"
+  - name: Kubera Alicja
+    type: "honorowy"
+  - name: Luberda Adrian
+    type: "honorowy"
+  - name: Markowski Dominik
+    type: "honorowy"
+  - name: Mikołajek Piotr
+    type: "honorowy"
+  - name: Milczarek Hubert
+    type: "honorowy"
+  - name: Nowak Paweł
+    type: "honorowy"
+  - name: Płatek Mateusz
+    type: "honorowy"
+  - name: Przach Natalia
+    type: "honorowy"
+  - name: Pustułka Bartosz
+    type: "honorowy"
+  - name: Rykowska Małgorzata
+    type: "honorowy"
+  - name: Szewczyk Krzysztof
+    type: "honorowy"
+  - name: Szewczyk Alicja
+    type: "honorowy"
+  - name: Ziębiński Piotr
+    type: "honorowy"
+  - name: Życzkowski Jan
+    type: "honorowy"
+  - name: Baczmański Maciej
+    type: "honorowy"
+  - name: Pudło Jakub
+    type: "honorowy"

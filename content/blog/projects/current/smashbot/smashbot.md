@@ -1,4 +1,5 @@
 ---
+description: Przepotężny robót bojowy z aluminium ucze
 lastmod: 2023-06-17T10:13:20Z
 head:
   meta:
@@ -14,7 +15,8 @@ head:
       content: 2023-03-20T19:40:00Z
 ---
 
-# Smashbot
+# Aluminum Chariot
+
 
 <!-- markdownlint-disable MD003 MD013 -->
 ::image-carousel
