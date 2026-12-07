@@ -19,121 +19,324 @@
 
 people:
   # --- zarząd (osoby z board) ---
-  - name: Karpiak Mateusz
-    coordinator: "Zebulon"
+  - name: "Karpiak Mateusz"
     type: "czlonek"
     board: "Prezes"
     featured: true
+    coordinator: "Zebulon, TWT, CZŁAP CZŁAP"
     photo: "/img/zarzad/karpiak.jpg"
-    projects: [Zebulon, Modułowa Przestrzeń Badawcza, Smashbot]
-  - name: Piotrowski Andrzej
+    projects:
+      [
+        "Zebulon",
+        "TWT",
+        "CZŁAP CZŁAP",
+        "Modułowa Przestrzeń Badawcza",
+        "Smashbot",
+      ]
+  - name: "Piotrowski Andrzej"
+    type: "czlonek"
     board: "Wiceprezes"
+    coordinator: "EUGENIUSZ, ROBOPAZUR"
     photo: "/img/zarzad/piotrowski.jpg"
-  - name: Wojtas Jakub
+    projects: ["EUGENIUSZ", "ROBOPAZUR", "Wheel-E"]
+  - name: "Wojtas Jakub"
     type: "czlonek"
     board: "Koordynator Koordynatorów"
     photo: "/img/zarzad/wojtas.jpg"
-  - name: Mazur Szymon
+    projects: ["Smashbot"]
+  - name: "Mazur Szymon"
     type: "czlonek"
     board: "Rzecznik"
+    coordinator: "ARGOS"
     photo: "/img/zarzad/mazur.jpg"
-  - name: Joniec Karol
+    projects: ["ARGOS", "Wheel-E"]
+  - name: "Joniec Karol"
     type: "czlonek"
     board: "Skarbnik"
+    coordinator: "KLATKA"
     photo: "/img/zarzad/joniec.jpg"
+    projects: ["KLATKA", "ARGOS"]
 
   # --- członkowie ---
-  - name: Adamek Miłosz
+  - name: "Adamek Miłosz"
     type: "czlonek"
-  - name: Andruch Piotr
+    projects: ["Wheel-E"]
+  - name: "Andruch Paweł"
     type: "czlonek"
-  - name: Bałys Szymon
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Andruch Piotr"
     type: "czlonek"
-  - name: Bartuzi Krzysztof
+    projects: ["Smashbot"]
+  - name: "Bałys Szymon"
     type: "czlonek"
-  - name: Ciecierska Amelia
+    projects: ["Zebulon"]
+  - name: "Bandas Łukasz"
     type: "czlonek"
-  - name: Gałązka Piotr
+    projects: ["ARGOS"]
+  - name: "Bartuzi Krzysztof"
     type: "czlonek"
-  - name: Gładysz Szymon
+    coordinator: "PAFIK"
+    projects: ["PAFIK"]
+  - name: "Bielski Igor"
     type: "czlonek"
-  - name: Hrymak Wiktor
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Biernacki Michał"
     type: "czlonek"
-  - name: Jelonek Kacper
+    projects: ["MICROMOUSE"]
+  - name: "Bokuyemskyy Ivan"
     type: "czlonek"
-  - name: Kaczyński Emilian
+    projects: ["ARGOS"]
+  - name: "Chmielowiec Witold"
     type: "czlonek"
-  - name: Kisielewicz Jakub
+    projects: ["ARGOS"]
+  - name: "Ciecierska Amelia"
+    type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Czernek Mikołaj"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Dusza Kacper"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Flak Julia"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Gadzina Łukasz"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Gała Bartłomiej"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Gałązka Piotr"
+    type: "czlonek"
+    projects: ["KLATKA", "ARGOS"]
+  - name: "Gładysz Szymon"
+    type: "czlonek"
+    projects: ["Zebulon"]
+  - name: "Gorycki Stanisław"
+    type: "czlonek"
+    projects: ["Wheel-E"]
+  - name: "Górak Tymoteusz"
+    type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Habdas Jan"
+    type: "czlonek"
+    projects: ["Wheel-E", "ARGOS"]
+  - name: "Hrymak Wiktor"
+    type: "czlonek"
+    projects: ["Kiwon", "EUGENIUSZ"]
+  - name: "Jarzyna Maciej"
+    type: "czlonek"
+    projects: ["ROBOPAZUR"]
+  - name: "Jelonek Kacper"
+    type: "czlonek"
+    projects: ["Syntezator"]
+  - name: "Jura Krzysztof"
+    type: "czlonek"
+    projects: ["Wheel-E"]
+  - name: "Kaczak Mateusz"
+    type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Kaczyński Emilian"
+    type: "czlonek"
+    projects: ["Kiwon", "KLATKA", "RC_TECHNIKA"]
+  - name: "Kamiński Krzysztof"
+    type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Karweta Franciszek"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Kieblesz Mateusz"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Kiełbasa Kacper"
+    type: "czlonek"
+    projects: ["PAFIK"]
+  - name: "Kiełkowski Stanisław"
+    type: "czlonek"
+    projects: ["Kiwon", "EUGENIUSZ"]
+  - name: "Kisielewicz Jakub"
+    type: "czlonek"
     coordinator: "Smashbot"
+    projects: ["Smashbot"]
+  - name: "Kisielewicz Jonatan"
     type: "czlonek"
-    projects: [Smashbot, Zebulon]
-  - name: Maciuga Adam
+    projects: ["ARGOS"]
+  - name: "Kisieliński Kacper"
+    type: "czlonek"
+    projects: ["LF1"]
+  - name: "Kołtek Maciej"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Kopecki Krzysztof"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Kot Michał"
+    type: "czlonek"
+    projects: ["RC_TECHNIKA"]
+  - name: "Krok Paweł"
+    type: "czlonek"
+    projects: ["PAFIK"]
+  - name: "Kubica Szymon"
+    type: "czlonek"
+    projects: ["MICROMOUSE"]
+  - name: "Kulisa Mikołaj"
+    type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Kwak Karol"
+    type: "czlonek"
+    projects: ["MICROMOUSE"]
+  - name: "Lund Amelia"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Łyko Marcin"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Maciuga Adam"
+    type: "czlonek"
     coordinator: "Wheel-E"
+    projects: ["Wheel-E", "ARGOS"]
+  - name: "Malinka Maria"
     type: "czlonek"
-    projects: [Wheel-E]
-  - name: Malituin Oleksandr
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Malituin Oleksandr"
     type: "czlonek"
-  - name: Maszczyk Karol
+    projects: ["Zebulon", "ARGOS"]
+  - name: "Marika Bauer"
     type: "czlonek"
-  - name: Olszak Anna
+    projects: ["PR"]
+  - name: "Maszczyk Karol"
     type: "czlonek"
-  - name: Osowski Jakub
-    coordinator: "Micro Mouse"
+    projects: ["EUGENIUSZ"]
+  - name: "Matejko Mateusz"
     type: "czlonek"
-    projects: [Micro Mouse]
-  - name: Stec Samuel
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Mazur Jan"
     type: "czlonek"
-  - name: Szot Jan
+    projects: ["ARGOS"]
+  - name: "Milewski Marceli"
     type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Myćka Kamil"
+    type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Nowacki Jan"
+    type: "czlonek"
+    projects: ["APEX"]
+  - name: "Olszak Anna"
+    type: "czlonek"
+    projects: ["EUGENIUSZ"]
+  - name: "Osowski Jakub"
+    type: "czlonek"
+    coordinator: "MICROMOUSE"
+    projects: ["MICROMOUSE"]
+  - name: "Paciorek Adrianna"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Patek Oliwia"
+    type: "czlonek"
+    projects: ["ROBOPAZUR"]
+  - name: "Pietrus Mateusz"
+    type: "czlonek"
+    projects: ["APEX"]
+  - name: "Piotrowski Jakub"
+    type: "czlonek"
+    projects: ["ROBOPAZUR"]
+  - name: "Pytlarz Mikołaj"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Rogala Artur"
+    type: "czlonek"
+    projects: ["ROBOPAZUR"]
+  - name: "Rutkowski Jakub"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Smoliński Mikołaj"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Stanowski Paweł"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Stec Samuel"
+    type: "czlonek"
+    coordinator: "Kiwon"
+    projects: ["Kiwon", "EUGENIUSZ"]
+  - name: "Stopa Wiktor"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Strzeboński Eryk"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Suliga Mateusz"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Szkrobol Tymoteusz"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Szot Jacek"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
+  - name: "Szot Jan"
+    type: "czlonek"
+    projects: ["Wheel-E", "ARGOS"]
+  - name: "Weimer Adam"
+    type: "czlonek"
+    projects: ["ROBOPAZUR"]
+  - name: "Zagajewski Jan"
+    type: "czlonek"
+    projects: ["ARGOS"]
+  - name: "Żurek Agata"
+    type: "czlonek"
+    projects: ["PROJEKT_PRÓBNY"]
 
   # --- członkowie honorowi ---
-  - name: Jakub Sikora
+  - name: "Jakub Sikora"
     type: "honorowy"
-  - name: Mateusz Szynal
+  - name: "Mateusz Szynal"
     type: "honorowy"
-  - name: Sebastian Soczawa
+  - name: "Sebastian Soczawa"
     type: "honorowy"
-  - name: Aleksandrowicz Maciej
+  - name: "Aleksandrowicz Maciej"
     type: "honorowy"
-  - name: Bieszczad Rafał
+  - name: "Bieszczad Rafał"
     type: "honorowy"
-  - name: Borkowski Mariusz
+  - name: "Borkowski Mariusz"
     type: "honorowy"
-  - name: Hadasz Artur
+  - name: "Hadasz Artur"
     type: "honorowy"
-  - name: Janiczka Rafał
+  - name: "Janiczka Rafał"
     type: "honorowy"
-  - name: Kozłowski Bartosz
+  - name: "Kozłowski Bartosz"
     type: "honorowy"
-  - name: Kubera Alicja
+  - name: "Kubera Alicja"
     type: "honorowy"
-  - name: Luberda Adrian
+  - name: "Luberda Adrian"
     type: "honorowy"
-  - name: Markowski Dominik
+  - name: "Markowski Dominik"
     type: "honorowy"
-  - name: Mikołajek Piotr
+  - name: "Mikołajek Piotr"
     type: "honorowy"
-  - name: Milczarek Hubert
+  - name: "Milczarek Hubert"
     type: "honorowy"
-  - name: Nowak Paweł
+  - name: "Nowak Paweł"
     type: "honorowy"
-  - name: Płatek Mateusz
+  - name: "Płatek Mateusz"
     type: "honorowy"
-  - name: Przach Natalia
+  - name: "Przach Natalia"
     type: "honorowy"
-  - name: Pustułka Bartosz
+  - name: "Pustułka Bartosz"
     type: "honorowy"
-  - name: Rykowska Małgorzata
+  - name: "Rykowska Małgorzata"
     type: "honorowy"
-  - name: Szewczyk Krzysztof
+  - name: "Szewczyk Krzysztof"
     type: "honorowy"
-  - name: Szewczyk Alicja
+  - name: "Szewczyk Alicja"
     type: "honorowy"
-  - name: Ziębiński Piotr
+  - name: "Ziębiński Piotr"
     type: "honorowy"
-  - name: Życzkowski Jan
+  - name: "Życzkowski Jan"
     type: "honorowy"
-  - name: Baczmański Maciej
+  - name: "Baczmański Maciej"
     type: "honorowy"
-  - name: Pudło Jakub
+  - name: "Pudło Jakub"
     type: "honorowy"
