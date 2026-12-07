@@ -16,23 +16,14 @@ channels:
     title: "Współpraca i sponsoring (PR/FR)"
     text: "Szukasz partnera do projektu, chcesz wesprzeć koło albo Robocomp, zaprosić nas z robotami na wydarzenie? Napisz do sekcji PR/FR, która zajmuje się współpracą z firmami."
     topics: ["Sponsoring", "Wspólne projekty", "Pokazy i warsztaty", "Patronaty"]
-    email: "prfr@example.com"
+    email: "integra@agh.edu.pl"
     people:
-      - name: "Jan Kowalski"
-        role: "Koordynator PR/FR"
+      - name: "Mateusz Karpiak"
+        role: "Prezes KN Integra"
         photo: ""
-        email: "jan.kowalski@example.com"
-        phone: "+48 600 000 001"
-      - name: "Anna Nowak"
-        role: "PR/FR · sponsoring"
-        photo: ""
-        email: "anna.nowak@example.com"
-        phone: "+48 600 000 002"
-      - name: "Piotr Wiśniewski"
-        role: "PR/FR · wydarzenia"
-        photo: ""
-        email: "piotr.wisniewski@example.com"
-        phone: "+48 600 000 003"
+        email: "matkarpiak@student.agh.edu.pl"
+        phone: "+48 538 456 148"
+
 
   - id: dolacz
     icon: "🎓"
@@ -46,10 +37,9 @@ channels:
       - label: "Facebook"
         href: "https://www.facebook.com/knintegra"
     people:
-      - name: "Karpiak Mateusz"
-        role: "Prezes"
-        email: "prezes@example.com"
-        phone: "+48 600 000 004"
+      - name: "Mazur Szymon"
+        role: "Rzecznik"
+        email: "integra@agh.edu.pl"
 
   - id: robocomp
     icon: "🏆"
@@ -59,7 +49,7 @@ channels:
     text: "Pytania o zapisy, regulaminy kategorii i sam festiwal najlepiej kierować przez stronę Robocompa."
     links:
       - label: "Strona Robocompa"
-        href: "https://www.robocomp.info"
+        href: "https://www.robocomp.dev"
 
   - id: ogolne
     icon: "✉️"
@@ -67,12 +57,11 @@ channels:
     audience: "Wszyscy"
     title: "Inne sprawy"
     text: "Media, uczelnia, pytania ogólne: napisz do zarządu koła."
-    email: "kontakt@example.com"
+    email: "integra@agh.edu.pl"
     people:
       - name: "Mazur Szymon"
         role: "Rzecznik"
-        email: "rzecznik@example.com"
-        phone: "+48 600 000 005"
+        email: "integra@agh.edu.pl"
 
 # Siedziba koła (puste pola się nie pokazują)
 place:
