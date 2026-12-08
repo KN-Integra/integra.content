@@ -62,7 +62,7 @@ people:
     projects: ["Argos"]
   - name: "Andruch Paweł"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Andruch Piotr"
     type: "czlonek"
     projects: ["Smashbot"]
@@ -78,7 +78,7 @@ people:
     projects: ["PAFIK"]
   - name: "Bielski Igor"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Biernacki Michał"
     type: "czlonek"
     projects: ["MICROMOUSE"]
@@ -97,10 +97,10 @@ people:
     projects: ["ARGOS"]
   - name: "Dusza Kacper"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Flak Julia"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Gadzina Łukasz"
     type: "czlonek"
     projects: ["ARGOS"]
@@ -145,7 +145,7 @@ people:
     projects: ["EUGENIUSZ"]
   - name: "Karweta Franciszek"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Kieblesz Mateusz"
     type: "czlonek"
     projects: ["ARGOS"]
@@ -188,17 +188,17 @@ people:
     projects: ["MICROMOUSE"]
   - name: "Lund Amelia"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Łyko Marcin"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Maciuga Adam"
     type: "czlonek"
     coordinator: "Wheel-E"
     projects: ["Wheel-E", "ARGOS"]
   - name: "Malinka Maria"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Malituin Oleksandr"
     type: "czlonek"
     projects: ["Zebulon", "ARGOS"]
@@ -210,7 +210,7 @@ people:
     projects: ["EUGENIUSZ"]
   - name: "Matejko Mateusz"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Mazur Jan"
     type: "czlonek"
     projects: ["ARGOS"]
@@ -244,7 +244,7 @@ people:
     projects: ["ROBOPAZUR"]
   - name: "Pytlarz Mikołaj"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Rogala Artur"
     type: "czlonek"
     projects: ["ROBOPAZUR"]
@@ -253,7 +253,7 @@ people:
     projects: ["ARGOS"]
   - name: "Smoliński Mikołaj"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Stanowski Paweł"
     type: "czlonek"
     projects: ["ARGOS"]
@@ -272,10 +272,10 @@ people:
     projects: ["ARGOS"]
   - name: "Szkrobol Tymoteusz"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Szot Jacek"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
   - name: "Szot Jan"
     type: "czlonek"
     projects: ["Wheel-E", "ARGOS"]
@@ -287,7 +287,7 @@ people:
     projects: ["ARGOS"]
   - name: "Żurek Agata"
     type: "czlonek"
-    projects: ["PROJEKT_PRÓBNY"]
+    projects: ["LF0s"]
 
   # --- członkowie honorowi ---
   - name: "Jakub Sikora"
