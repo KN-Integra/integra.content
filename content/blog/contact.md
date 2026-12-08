@@ -4,17 +4,28 @@ title: Kontakt
 
 # Kontakt
 
-Wybierz, w jakiej sprawie piszesz. Trafisz od razu do osób, które się tym zajmują.
-
 ::contact-hub
 ---
+# Główne adresy koła: duże kafle na samej górze strony.
+main:
+  title: "Napisz do nas"
+  text: "Nie wiesz, gdzie napisać? Wybierz adres ogólny."
+  emails:
+    - label: "Kontakt ogólny i współpraca"
+      note: "Firmy, uczelnia, media, pytania"
+      email: "integra@agh.edu.pl"
+    # UWAGA: przykładowy adres, podmień na prawdziwy (albo usuń te 3 linijki)
+    - label: "Rekrutacja"
+      note: "Dla studentów, którzy chcą dołączyć"
+      email: "integra@agh.edu.pl"
+
 channels:
   - id: wspolpraca
     icon: "🤝"
     color: "#f5b301"
     audience: "Firmy i organizacje"
-    title: "Współpraca i sponsoring (PR/FR)"
-    text: "Szukasz partnera do projektu, chcesz wesprzeć koło albo Robocomp, zaprosić nas z robotami na wydarzenie? Napisz do sekcji PR/FR, która zajmuje się współpracą z firmami."
+    title: "Współpraca i sponsoring"
+    text: "Szukasz partnera do projektu, chcesz wesprzeć koło albo Robocomp, zaprosić nas z robotami na wydarzenie? Napisz, chętnie porozmawiamy."
     topics: ["Sponsoring", "Wspólne projekty", "Pokazy i warsztaty", "Patronaty"]
     email: "integra@agh.edu.pl"
     people:
@@ -24,7 +35,6 @@ channels:
         email: "matkarpiak@student.agh.edu.pl"
         phone: "+48 538 456 148"
 
-
   - id: dolacz
     icon: "🎓"
     color: "#10b981"
@@ -32,12 +42,13 @@ channels:
     title: "Dołącz do koła"
     text: "Studiujesz na AGH i chcesz budować roboty? Odezwij się, opowiemy o projektach i o tym, jak zacząć."
     topics: ["Rekrutacja", "Projekty", "Spotkania"]
-    email: "rekrutacja@example.com"
+    # UWAGA: przykładowy adres, podmień na prawdziwy
+    email: "integra@agh.edu.pl"
     links:
       - label: "Facebook"
         href: "https://www.facebook.com/knintegra"
     people:
-      - name: "Mazur Szymon"
+      - name: "Szymon Mazur"
         role: "Rzecznik"
         email: "integra@agh.edu.pl"
 
@@ -51,18 +62,6 @@ channels:
       - label: "Strona Robocompa"
         href: "https://www.robocomp.dev"
 
-  - id: ogolne
-    icon: "✉️"
-    color: "#a78bfa"
-    audience: "Wszyscy"
-    title: "Inne sprawy"
-    text: "Media, uczelnia, pytania ogólne: napisz do zarządu koła."
-    email: "integra@agh.edu.pl"
-    people:
-      - name: "Mazur Szymon"
-        role: "Rzecznik"
-        email: "integra@agh.edu.pl"
-
 # Siedziba koła (puste pola się nie pokazują)
 place:
   address: "AGH, budynek B1\nal. Mickiewicza 30, Kraków"
@@ -74,6 +73,7 @@ supervisor:
   title: "dr hab. inż."
   name: "Marek Długosz"
   unit: "Katedra Automatyki i Robotyki, WEAIiIB AGH"
+  # UWAGA: przykładowy adres, podmień na prawdziwy (albo zostaw pusty: "")
   email: "opiekun@example.com"
   photo: ""
   page: "https://www.agh.edu.pl"
@@ -82,7 +82,7 @@ socials:
   - label: "Facebook"
     href: "https://www.facebook.com/knintegra"
   - label: "Robocomp"
-    href: "https://www.robocomp.info"
+    href: "https://www.robocomp.dev"
 ---
 ::
 

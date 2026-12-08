@@ -104,6 +104,10 @@ people:
   - name: "Gadzina Łukasz"
     type: "czlonek"
     projects: ["ARGOS"]
+  - name: " Łukasz"
+    type: "czlonek"
+    projects: ["ARGOS"]
+
   - name: "Gała Bartłomiej"
     type: "czlonek"
     projects: ["ARGOS"]
@@ -127,7 +131,7 @@ people:
     projects: ["Kiwon", "EUGENIUSZ"]
   - name: "Jarzyna Maciej"
     type: "czlonek"
-    projects: ["ROBOPAZUR"]
+    projects: ["PARTROX"]
   - name: "Jelonek Kacper"
     type: "czlonek"
     projects: ["Syntezator"]
@@ -235,19 +239,19 @@ people:
     projects: ["ARGOS"]
   - name: "Patek Oliwia"
     type: "czlonek"
-    projects: ["ROBOPAZUR"]
+    projects: ["PARTROX"]
   - name: "Pietrus Mateusz"
     type: "czlonek"
     projects: ["APEX"]
   - name: "Piotrowski Jakub"
     type: "czlonek"
-    projects: ["ROBOPAZUR"]
+    projects: ["PARTROX"]
   - name: "Pytlarz Mikołaj"
     type: "czlonek"
     projects: ["LF0s"]
   - name: "Rogala Artur"
     type: "czlonek"
-    projects: ["ROBOPAZUR"]
+    projects: ["PARTROX"]
   - name: "Rutkowski Jakub"
     type: "czlonek"
     projects: ["ARGOS"]
@@ -281,7 +285,8 @@ people:
     projects: ["Wheel-E", "ARGOS"]
   - name: "Weimer Adam"
     type: "czlonek"
-    projects: ["ROBOPAZUR"]
+    projects: ["PARTROX"]
+    coordinator: "PARTRX"
   - name: "Zagajewski Jan"
     type: "czlonek"
     projects: ["ARGOS"]
