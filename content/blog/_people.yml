@@ -36,9 +36,8 @@ people:
   - name: "Piotrowski Andrzej"
     type: "czlonek"
     board: "Wiceprezes"
-    coordinator: "EUGENIUSZ, ROBOPAZUR"
     photo: "/img/zarzad/piotrowski.jpg"
-    projects: ["EUGENIUSZ", "ROBOPAZUR", "Wheel-E"]
+    projects: ["EUGENIUSZ", "Wheel-E"]
   - name: "Wojtas Jakub"
     type: "czlonek"
     board: "Koordynator Koordynatorów"
@@ -58,9 +57,9 @@ people:
     projects: ["KLATKA", "ARGOS"]
 
   # --- członkowie ---
-  - name: "Adamek Miłosz"
+  - name: "Michał Motyka"
     type: "czlonek"
-    projects: ["Wheel-E"]
+    projects: ["Argos"]
   - name: "Andruch Paweł"
     type: "czlonek"
     projects: ["PROJEKT_PRÓBNY"]
@@ -92,6 +91,7 @@ people:
   - name: "Ciecierska Amelia"
     type: "czlonek"
     projects: ["EUGENIUSZ"]
+    coordinator: "EUGENIUSZ"
   - name: "Czernek Mikołaj"
     type: "czlonek"
     projects: ["ARGOS"]
